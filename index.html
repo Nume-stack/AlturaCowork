@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Escritorios, oficinas y salas listas para que tu equipo se concentre, se reuna y crezca sin preocuparse por nada mas.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <title>Prueba tecnica</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <header class="header">
+
+        <input type="checkbox" id="menu-toggle" class="menu-toggle">
+
+        <div class="header-top">
+
+            <a href="#" class="logo">
+                Altura<span>Cowork</span>
+            </a>
+
+
+            <label for="menu-toggle" class="menu-button">
+                <span class="menu-icon" aria-hidden="true">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </span>
+                Menu
+            </label>
+
+        </div>
+
+        <nav class="menu-nav" aria-label="Navegación principal">
+
+            <ul class="menu-list">
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">Nosotros</a></li>
+                <li><a href="#">Espacios</a></li>
+                <li><a href="#">Preguntas</a></li>
+                <li><a href="#">Opiniones</a></li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <main class="main">
+
+        <section class="hero">
+            <div class="container-hero">
+                <h1><span>Espacios que <br> impulsan</span> tu <br>forma de trabajar</h1>
+
+                <p>Escritorios, oficinas y salas listas apra que tu equipo se concentre, se reuna y crezca sin
+                    preocupaciones</p>
+
+                <form action="#hero" class="form-visit">
+                    <label for="email"></label>
+                    <input type="email" id="email" name="email" autocomplete="email" placeholder="tucorreo@ejemplo.com"
+                        required>
+                    <button type="submit">Reservar visita</button>
+                </form>
+            </div>
+        </section>
+
+        <section class="about">
+            <div class="info">
+                <span class="span">
+                    NOSOTROS
+                </span>
+                <H2>Un lugar pensado para concentrarte y conectar</H2>
+                <p>Tenemos tres sedes en El Poblado, Laureles y Envigado con internet de fibra, cafe de origen y
+                    comunidad. LLegas con tu portatil y nosotros nos encargamos del resto.</p>
+                <a href="#spaces">
+                    Ver espacios &rarr;
+                </a>
+            </div>
+
+        </section>
+
+        <section class="spaces">
+            <div class="info">
+                <span class="span">
+                    ESPACIOS
+                </span>
+                <H2>
+                    Planes para cada etapa de tu equipo
+                </H2>
+                <p>Freelancers, startups y equipos remotos ya trabajan con nosotros</p>
+            </div>
+            <div class="type-spaces">
+                <article>
+                    <img src="assets/icons/monitor.svg" alt="imagen de monitor">
+                    <div class="info-card">
+                        <h3>
+                            Escritorio Flexible
+                        </h3>
+                        <p>Elige cualquier puesto libre y trabaja el dia que quieras.</p>
+                    </div>
+                </article>
+
+                <article>
+                    <img src="assets/icons/circle-arrow-up-right-exit.svg" alt="imagen de una oficina privada">
+                    <div class="info-card">
+                        <h3>
+                            Oficina Privada
+                        </h3>
+                        <p>Un esapcio cerrado para tu equipo, con llave yy mobiliario incluido.</p>
+                    </div>
+                </article>
+
+                <article>
+                    <img src="assets/icons/users.svg" alt="imagen de salas de reunion">
+                    <div class="info-card">
+                        <h3>
+                            Salas de reunion
+                        </h3>
+                        <p>Reservalas por horas, con pantalla y videollamada listas.</p>
+                    </div>
+                </article>
+
+            </div>
+
+        </section>
+
+        <section class="faq">
+
+        </section>
+
+        <section class="testimonials">
+            <!-- Carrusel -->
+        </section>
+
+        <section class="testimonials">
+
+            <div class="testimonials-info">
+                <span class="span">TESTIMONIOS</span>
+
+                <h2>Lo que dicen quienes trabajan con nosotros</h2>
+
+                <p>
+                    Conoce las experiencias de las personas que encontraron
+                    en Altura Cowork un lugar para crecer.
+                </p>
+            </div>
+
+            <div class="carousel">
+
+                <div class="carousel-track">
+
+                    <article class="testimonial-card">
+                        <div class="testimonial-user">
+                            <img src="assets/images/persona1.jpg" alt="Fotografía de Laura">
+                            <div>
+                                <h3>Laura Gómez</h3>
+                                <span>Diseñadora freelance</span>
+                            </div>
+                        </div>
+
+                        <p>
+                            "Un espacio increíble para trabajar. El ambiente
+                            es tranquilo y la comunidad es excelente."
+                        </p>
+
+                        <div class="testimonial-stars" aria-label="5 de 5 estrellas">
+                            ★★★★★
+                        </div>
+                    </article>
+
+                    <article class="testimonial-card">
+                        <div class="testimonial-user">
+                            <img src="assets/images/persona2.jpg" alt="Fotografía de Andrés">
+                            <div>
+                                <h3>Andrés Pérez</h3>
+                                <span>Desarrollador web</span>
+                            </div>
+                        </div>
+
+                        <p>
+                            "Me encanta poder reservar salas de reunión
+                            y trabajar con todas las comodidades."
+                        </p>
+
+                        <div class="testimonial-stars" aria-label="5 de 5 estrellas">
+                            ★★★★★
+                        </div>
+                    </article>
+
+                    <article class="testimonial-card">
+                        <div class="testimonial-user">
+                            <img src="assets/images/persona3.jpg" alt="Fotografía de Camila">
+                            <div>
+                                <h3>Camila Torres</h3>
+                                <span>Emprendedora</span>
+                            </div>
+                        </div>
+
+                        <p>
+                            "Encontré un lugar donde puedo concentrarme,
+                            conectar con otras personas y hacer crecer mi negocio."
+                        </p>
+
+                        <div class="testimonial-stars" aria-label="5 de 5 estrellas">
+                            ★★★★★
+                        </div>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+    <footer>
+
+    </footer>
+</body>
+
+</html>
